@@ -1,0 +1,13 @@
+target/
+reports/
+screenshots/
+test-output/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+*.log
+.DS_Store
+Thumbs.db

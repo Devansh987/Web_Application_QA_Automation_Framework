@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Swag Labs Regression Suite">
+    <listeners>
+        <listener class-name="com.swaglabs.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Regression Tests">
+        <packages>
+            <package name="com.swaglabs.automation.tests.*"/>
+        </packages>
+    </test>
+</suite>
